@@ -3,6 +3,9 @@ name: Deploy PropertyLite to ECS1
 on:
   push:
     branches: [main]
+    paths:
+      - 'week-10/**'
+      - '.github/workflows/deploy.yml'
 
 permissions:
   id-token: write
