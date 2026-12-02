@@ -27,7 +27,7 @@ jobs:
 
       - name: Build and Push
         run: |
-          cd week12/propertylite
+          cd week-12/propertylite
           docker build -t property-api:v1-blue .
           docker tag property-api:v1-blue 239124108981.dkr.ecr.us-west-1.amazonaws.com/property-api:v1-blue
           docker push 239124108981.dkr.ecr.us-west-1.amazonaws.com/property-api:v1-blue
